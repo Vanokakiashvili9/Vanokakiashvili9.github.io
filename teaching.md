@@ -15,31 +15,24 @@ I have served as a teaching assistant at Constructor University, conducting tuto
        style="width: 100%; max-width: 650px; height: auto; border-radius: 8px;">
 </div>
 
+
 ## Teaching Assistant Positions
 
-### Number Theory
+- **Number Theory** — **Constructor University** · Fall 2026
 
-**Constructor University** · Fall 2026
+  Conduct weekly problem-solving sessions, covering number-theoretic problems and helping students develop rigorous mathematical reasoning.
 
-Conduct weekly problem-solving sessions, covering number-theoretic problems and helping students develop rigorous mathematical reasoning.
+- **Algebra** — **Constructor University** · Fall 2026
 
-### Algebra
+  Conduct weekly problem-solving sessions, helping students develop their understanding of abstract algebra and work through mathematical problems.
 
-**Constructor University** · Fall 2026
+- **Matrix Algebra and Advanced Calculus 2** — **Constructor University** · Spring 2026
 
-Conduct weekly problem-solving sessions, helping students develop their understanding of abstract algebra and work through mathematical problems.
+  Conducted tutorials and problem-solving sessions covering topics in matrix algebra and advanced calculus.
 
-### Matrix Algebra and Advanced Calculus 2
+- **Analysis I** — **Constructor University** · Fall 2025
 
-**Constructor University** · Spring 2026
-
-Conducted tutorials and problem-solving sessions covering topics in matrix algebra and advanced calculus.
-
-### Analysis I
-
-**Constructor University** · Fall 2025
-
-Conducted biweekly tutorials and problem-solving sessions, helping students understand the course material and develop a solid foundation in mathematical analysis.
+  Conducted biweekly tutorials and problem-solving sessions, helping students understand the course material and develop a solid foundation in mathematical analysis.
 
 ## Tutorial Sheets
 
