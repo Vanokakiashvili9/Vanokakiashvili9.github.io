@@ -4,19 +4,28 @@ layout: homepage
 
 {% include navigation.html %}
 
-<div style="text-align: center; margin: 25px 0;">
-  <img src="{{ '/assets/img/profile.jpg' | relative_url }}"
-       alt="Portrait of Vano Kakiashvili"
-       style="width: 290px; height: 290px; object-fit: cover; object-position: 75% 50%; border-radius: 0;">
+
+<div style="display: flex; align-items: center; gap: 35px; margin: 25px 0 35px; flex-wrap: wrap;">
+
+  <div style="flex: 0 0 290px; text-align: left;">
+    <img src="{{ '/assets/img/profile.jpg' | relative_url }}"
+         alt="Portrait of Vano Kakiashvili"
+         style="width: 290px; height: 290px; object-fit: cover; object-position: 75% 50%; border-radius: 0;">
+  </div>
+
+  <div style="flex: 1; min-width: 250px;">
+
+    <h1>Welcome</h1>
+
+    <p>I am an undergraduate student pursuing a B.Sc. in Mathematics, Modeling and Data Analytics at Constructor University in Bremen, Germany.</p>
+
+    <p>My primary academic interest is <strong>number theory</strong>, broadly understood, and I am interested in exploring different areas of pure mathematics. I enjoy independent mathematical study and research, particularly problems that combine algebraic structures with arithmetic questions.</p>
+
+    <p>In summer 2026, I participated in a research internship at the University of Ottawa under the supervision of Professor Antonio Lei. My project, <em>Elliptic Curves, Isogeny Graphs and Iwasawa Theory</em>, introduced me to research at the intersection of these areas.</p>
+
+  </div>
 </div>
 
-# Welcome
-
-I am an undergraduate student pursuing a B.Sc. in Mathematics, Modeling and Data Analytics at Constructor University in Bremen, Germany.
-
-My primary academic interest is **number theory**, broadly understood, and I am interested in exploring different areas of pure mathematics. I enjoy independent mathematical study and research, particularly problems that combine algebraic structures with arithmetic questions.
-
-In summer 2026, I participated in a research internship at the University of Ottawa under the supervision of Professor Antonio Lei. My project, *Elliptic Curves, Isogeny Graphs and Iwasawa Theory*, introduced me to research at the intersection of these areas.
 
 ## Research
 
