@@ -10,7 +10,7 @@ layout: homepage
   <div style="flex: 0 0 290px; text-align: left;">
     <img src="{{ '/assets/img/profile.jpg' | relative_url }}"
          alt="Portrait of Vano Kakiashvili"
-         style="width: 290px; height: 290px; object-fit: cover; object-position: 75% 50%; border-radius: 0;">
+         style="width: 290px; height: auto; max-width: 100%; object-fit: contain; border-radius: 0;">
   </div>
 
   <div style="flex: 1; min-width: 250px;">
@@ -21,15 +21,13 @@ layout: homepage
 
     <p>My primary academic interest is <strong>number theory</strong>, broadly understood, and I am interested in exploring different areas of pure mathematics. I enjoy independent mathematical study and research, particularly problems that combine algebraic structures with arithmetic questions.</p>
 
-    <p>In summer 2026, I participated in a research internship at the University of Ottawa under the supervision of Professor Antonio Lei. My project, <em>Elliptic Curves, Isogeny Graphs and Iwasawa Theory</em>, introduced me to research at the intersection of these areas.</p>
-
   </div>
 </div>
 
 
 ## Research
 
-My research interests lie primarily in **number theory, algebra, and topology**. Within number theory, I am particularly interested in elliptic curves and isogeny graphs. I remain open to other areas of pure mathematics as well.
+During summer 2026, I participated in a research internship at the University of Ottawa under the supervision of Professor Antonio Lei. My project, *Elliptic Curves, Isogeny Graphs and Iwasawa Theory*, introduced me to research at the intersection of these areas. My research interests lie primarily in **number theory, algebra, and topology**. Within number theory, I am particularly interested in elliptic curves and isogeny graphs. I remain open to other areas of pure mathematics as well.
 
 ### Islands in Isogeny Graphs with Level Structure
 
