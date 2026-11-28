@@ -10,7 +10,7 @@ layout: homepage
   <div style="flex: 0 0 290px; text-align: left;">
     <img src="{{ '/assets/img/profile.jpg' | relative_url }}"
          alt="Portrait of Vano Kakiashvili"
-         style="width: 290px; height: auto; max-width: 100%; object-fit: contain; border-radius: 0;">
+         style="width: 290px; height: auto; max-width: 100%; object-fit: contain; border-radius: 10;">
   </div>
 
   <div style="flex: 1; min-width: 250px;">
