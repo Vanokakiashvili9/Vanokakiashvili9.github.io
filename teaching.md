@@ -68,6 +68,7 @@ Tutorial sheets covering fundamental topics in number theory, with problems of v
 - [Tutorial 7 (PDF)](assets/files/Number_Theory_tutorial_7.pdf)
 - [Tutorial 8 (PDF)](assets/files/Number_Theory_tutorial_8.pdf)
 - [Tutorial 9 (PDF)](assets/files/Number_Theory_tutorial_9.pdf)
+- [Tutorial 10 (PDF)](assets/files/Number_Theory_tutorial_10.pdf)
 
 ### Algebra
 
@@ -82,6 +83,7 @@ Tutorial sheets focused on abstract algebra and group theory.
 - [Tutorial 7 (PDF)](assets/files/Algebra_tutorial_7.pdf)
 - [Tutorial 8 (PDF)](assets/files/Algebra_tutorial_8.pdf)
 - [Tutorial 9 (PDF)](assets/files/Algebra_tutorial_9.pdf)
+- [Tutorial 10 (PDF)](assets/files/Algebra_tutorial_10.pdf)
 
 ### Matrix Algebra and Advanced Calculus 2
 
