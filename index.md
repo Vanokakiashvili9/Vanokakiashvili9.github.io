@@ -60,4 +60,4 @@ I have served as a teaching assistant at Constructor University, conducting tuto
 
 For academic inquiries or discussions about mathematics, please feel free to contact me by email.
 
-[Download my CV (PDF)](assets/files/CV_Vano_Kakiashvili_20_11_2026.pdf)
+[Download my CV (PDF)](assets/files/CV_Vano_Kakiashvili_06_12_2026.pdf)
