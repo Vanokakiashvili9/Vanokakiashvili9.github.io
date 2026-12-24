@@ -53,7 +53,7 @@ I have served as a teaching assistant at Constructor University, conducting tuto
 ## Selected Achievements
 
 - **Honorable Mention**, International Mathematics Competition (IMC), 2025
-- **Bronze Medal**, Iranian Combinatorics Olympiad (ICO), 2025
+- **Silver and Bronze Medals**, Iranian Combinatorics Olympiad (ICO), 2026, 2025
 - **Winner**, Constructor University Integration Bee, 2024 and 2026
 
 ## Contact
