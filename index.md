@@ -27,7 +27,7 @@ layout: homepage
 
 ## Research
 
-During summer 2026, I participated in a research internship at the University of Ottawa under the supervision of Professor Antonio Lei. My project, *Elliptic Curves, Isogeny Graphs and Iwasawa Theory*, introduced me to research at the intersection of these areas. My research interests lie primarily in **number theory, algebra, and topology**. Within number theory, I am particularly interested in elliptic curves and isogeny graphs. I remain open to other areas of pure mathematics as well.
+During summer 2026, I participated in a research internship at the University of Ottawa under the supervision of Professor Antonio Lei. My project, *Elliptic Curves, Isogeny Graphs and Iwasawa Theory*, introduced me to research at the intersection of these areas. My research interests lie primarily in **number theory, algebra, and topology**. Within number theory, I am particularly interested in Analytic Number Theory and Algebra. I remain open to other areas of pure mathematics as well.
 
 ### Islands in Isogeny Graphs with Level Structure
 
